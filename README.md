@@ -1,172 +1,313 @@
 # 🍽️ Recipe Finder
 
-\<p align="center">   \<b>A React-based Recipe Discovery Web Application\</b>   \<br/>   Discover recipes, explore delicious meals, and make cooking inspiration accessible. \</p>
+### A React-Based Recipe Discovery Web Application
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black](https://img.shields.io/badge/React-19-61DAFB?logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Vite-Frontend%20Build%20Tool-646CFF?logo=vite&logoColor=white](https://img.shields.io/badge/Vite-Frontend%20Build%20Tool-646CFF?logo=vite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-Styling-1572B6?logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/License-MIT-green.svg](https://img.shields.io/badge/License-MIT-green.svg)" /> \</p>
+Recipe Finder is a frontend web application developed using **React.js, JavaScript, HTML5, and CSS3**, with Vite as the development and build tool.
+
+The project focuses on creating an accessible and interactive recipe discovery experience through a clean user interface. It demonstrates practical frontend development concepts, including component-based development, application logic, user interactions, and modern web development practices.
 
 ---
 
-## 📌 About The Project
+## 📌 Project Overview
 
-**Recipe Finder** is a frontend web application developed using React.js, JavaScript, HTML, and CSS.
+Discovering recipes should be simple, convenient, and enjoyable.
 
-The project focuses on providing an interactive platform for discovering recipes through a simple and user-friendly interface.
+Recipe Finder is designed to provide users with an interactive environment for exploring recipes and discovering meal ideas. The application brings together frontend technologies to create a structured and user-friendly browsing experience.
 
-It demonstrates modern frontend development practices, reusable React components, application state management, and responsive web design.
+The project was developed to apply modern React development concepts while building a practical web application.
 
-## ✨ Key Highlights
+**Project Information**
 
-- Modern React-based application.
-- Interactive user interface.
-- Recipe discovery experience.
-- Clean and user-friendly design.
-- Responsive frontend styling.
-- Fast development environment powered by Vite.
-- JavaScript-based application logic.
+| Attribute | Details |
+|---|---|
+| Project Name | Recipe Finder |
+| Project Type | Frontend Web Application |
+| Primary Language | JavaScript |
+| Frontend Library | React.js |
+| Build Tool | Vite |
+| Styling | CSS3 |
+| Markup | HTML5 |
+| Code Quality Tool | Oxlint |
+| Version Control | Git |
+| Repository Hosting | GitHub |
 
-## 🛠️ Tech Stack
+## 🎯 Project Objectives
 
-| Technology        | Usage                         |
-| ----------------- | ----------------------------- |
-| React.js          | Frontend library              |
-| JavaScript (ES6+) | Application logic             |
-| HTML5             | Page structure                |
-| CSS3              | Styling and layouts           |
-| Vite              | Development and build tooling |
-| Oxlint            | Code quality and linting      |
-| Git               | Version control               |
-| GitHub            | Source code hosting           |
+The primary objectives of this project are:
 
-## 📁 Project Structure
+- Develop an interactive web application using React.
+- Apply component-based frontend development.
+- Implement application functionality using JavaScript.
+- Create a structured and user-friendly interface.
+- Practice CSS-based interface design.
+- Understand modern frontend development workflows.
+- Manage source code using Git and GitHub.
+- Generate optimized production builds using Vite.
+
+## ✨ Application Capabilities
+
+The application is centered around recipe discovery and frontend interaction.
+
+Its intended user experience includes:
+
+- **Recipe Discovery:** Explore available recipe information.
+- **Search Experience:** Find recipes using the application's search interface.
+- **User Interaction:** Interact with application elements through the frontend.
+- **Interface Customization:** Work with the application's available visual themes.
+- **Content Presentation:** Display recipe-related information in an organized interface.
+
+*These descriptions should be retained only where the corresponding functionality is implemented in the current source code.*
+
+## 🛠️ Technology Stack
+
+### Frontend Development
+
+| Technology | Role in the Project |
+|---|---|
+| React.js | Building the application interface using reusable components |
+| JavaScript (ES6+) | Implementing application functionality and interactions |
+| HTML5 | Defining the web application structure |
+| CSS3 | Styling application elements and layouts |
+
+### Development Tools
+
+| Tool | Purpose |
+|---|---|
+| Vite | Frontend development server and production build |
+| npm | Dependency installation and script execution |
+| Oxlint | JavaScript code linting |
+| Git | Source code version control |
+| GitHub | Repository hosting and project management |
+
+## 🏗️ Application Architecture
+
+Recipe Finder follows a frontend application structure powered by React and Vite.
+
+The application uses the following development layers:
+
+**1. Presentation Layer**
+
+Responsible for displaying the application interface and presenting content to users.
+
+**2. Application Logic Layer**
+
+Responsible for JavaScript functionality, application state, and user interactions.
+
+**3. Styling Layer**
+
+Responsible for the visual presentation and layout of the application using CSS.
+
+This separation helps organize frontend responsibilities and supports maintainable application development.
+
+## 📂 Repository Structure
+
+The repository currently contains the following top-level structure:
 
 ```text
 Recipe-Finder/
 │
 ├── public/
+│   └── Public static assets
 │
 ├── src/
+│   └── React application source files
 │
 ├── .gitignore
+│
 ├── .oxlintrc.json
-├── README.md
+│
 ├── index.html
+│
 ├── package.json
+│
 ├── package-lock.json
-└── vite.config.js
+│
+├── vite.config.js
+│
+└── README.md
 ```
 
-## ⚙️ Getting Started
+### Important Files
 
-Follow these instructions to set up the project on your local machine.
+| File / Directory | Responsibility |
+|---|---|
+| `public/` | Public static assets |
+| `src/` | Main application source code |
+| `.gitignore` | Specifies files excluded from Git |
+| `.oxlintrc.json` | Oxlint configuration |
+| `index.html` | HTML entry point |
+| `package.json` | Project metadata, dependencies, and scripts |
+| `package-lock.json` | Records dependency versions |
+| `vite.config.js` | Vite configuration |
+| `README.md` | Project documentation |
+
+## ⚙️ Installation and Setup
+
+Follow the instructions below to download and execute the project locally.
 
 ### Prerequisites
 
-Make sure you have installed:
+Install the following software before proceeding:
 
-- Node.js
-- npm
-- Git
+- **Node.js:** JavaScript runtime environment.
+- **npm:** Node package manager.
+- **Git:** Version control system.
+- **Web Browser:** Chrome, Firefox, Edge, or another modern browser.
 
-### 1. Clone the repository
+### Step 1: Clone the Repository
+
+Open your terminal or PowerShell and execute:
 
 ```bash
 git clone https://github.com/yuvakirang/Recipe-Finder.git
 ```
 
-### 2. Navigate to the project directory
+### Step 2: Navigate to the Project
 
 ```bash
 cd Recipe-Finder
 ```
 
-### 3. Install dependencies
+### Step 3: Install Dependencies
+
+Install the required project packages:
 
 ```bash
 npm install
 ```
 
-### 4. Run the application
+### Step 4: Start the Development Server
+
+Run the application using Vite:
 
 ```bash
 npm run dev
 ```
 
-### 5. Open in your browser
+### Step 5: Access the Application
 
-Visit the local development URL displayed in your terminal.
+Open the local development URL displayed in the terminal.
 
-Default Vite URL:
+The default Vite development address is:
 
 ```text
 http://localhost:5173/
 ```
 
-## 📜 Available Scripts
+The application will be available in your browser.
 
-| Command           | Description                           |
-| ----------------- | ------------------------------------- |
-| `npm run dev`     | Starts the development server         |
-| `npm run build`   | Builds the application for production |
-| `npm run lint`    | Runs Oxlint checks                    |
-| `npm run preview` | Previews the production build         |
+## 📜 Available Development Commands
 
-## 🏗️ Production Build
+The project provides the following npm scripts:
 
-To create an optimized production build:
+| Command | Description |
+|---|---|
+| `npm run dev` | Starts the local development server |
+| `npm run build` | Generates an optimized production build |
+| `npm run lint` | Executes Oxlint checks |
+| `npm run preview` | Previews the production build locally |
+
+## 📦 Production Build and Optimization
+
+Vite provides a production build process that prepares the frontend application for deployment.
+
+### Generate Production Files
 
 ```bash
 npm run build
 ```
 
-The generated production files will be available inside the `dist` directory.
+The generated files are stored in:
 
-To preview the production build locally:
+```text
+dist/
+```
+
+### Preview the Production Build
 
 ```bash
 npm run preview
 ```
 
-## 🎯 Learning Outcomes
+This allows the production build to be tested locally before deployment.
 
-This project demonstrates practical experience with:
+## 🔍 Code Quality and Development Practices
 
-- React application development.
-- JavaScript ES6+ concepts.
-- Component-based frontend architecture.
-- State and event handling.
-- HTML and CSS integration.
-- Frontend development workflows.
-- Git and GitHub version control.
-- Vite production build process.
+The project uses modern frontend development tools and workflows.
 
-## 🚀 Future Enhancements
+The development practices include:
 
-Potential improvements for future versions:
+- Organizing application code within the React source directory.
+- Using JavaScript for application functionality.
+- Applying CSS for interface styling.
+- Managing dependencies through npm.
+- Maintaining project configuration through Vite.
+- Running code quality checks using Oxlint.
+- Tracking source code changes through Git.
+- Maintaining the project in a GitHub repository.
 
-- Advanced recipe search and filtering.
-- Search recipes using available ingredients.
-- Save and manage favorite recipes.
-- Detailed recipe instructions.
-- Meal categories and dietary preferences.
-- Improved accessibility and user experience.
+## 🧠 Technical Knowledge Demonstrated
+
+Working on Recipe Finder provides practical exposure to the following concepts:
+
+**React Development**
+- React application structure.
+- Component-based development.
+- Managing application data and state.
+- Handling user interactions.
+
+**JavaScript Development**
+- ES6+ syntax.
+- Functions and event handling.
+- Arrays and objects.
+- Conditional rendering and application logic.
+
+**Frontend Engineering**
+- HTML document structure.
+- CSS styling and layouts.
+- User interface development.
+- Responsive design principles.
+
+**Development Workflow**
+- npm package management.
+- Vite development and build commands.
+- JavaScript linting.
+- Git version control.
+- GitHub repository management.
+
+## 🚀 Future Development Roadmap
+
+The following improvements can be considered for future versions:
+
+| Enhancement | Description |
+|---|---|
+| Advanced Search | Improve recipe search and filtering capabilities |
+| Ingredient-Based Search | Discover recipes using available ingredients |
+| Recipe Categories | Organize recipes into different food categories |
+| Recipe Favorites | Allow users to save preferred recipes |
+| Detailed Recipe View | Provide structured cooking instructions |
+| Dietary Filters | Support different dietary preferences |
+| Accessibility | Improve keyboard navigation and accessibility |
+| Performance | Further optimize loading and rendering |
+
+These are potential future improvements, not claims about existing functionality.
 
 ## 👨‍💻 Developer
 
 **Yuva Kirang**
 
-Full Stack Web Developer | Python Backend Developer
+Aspiring Full Stack Web Developer | Python Backend Developer
 
-- GitHub: [@yuvakirang](https://github.com/yuvakirang)
-- Repository: [Recipe-Finder](https://github.com/yuvakirang/Recipe-Finder)
+Interested in building practical web applications using modern frontend and backend technologies.
 
-## 📄 License
+**GitHub Profile:**  
+https://github.com/yuvakirang
 
-This project is intended for educational and portfolio purposes.
+**Project Repository:**  
+https://github.com/yuvakirang/Recipe-Finder
 
----
+## 📄 Project Information
 
-\<p align="center">
-&#x20; \<b>Built with ❤️ using React.js\</b>
-&#x20; \<br/>
-&#x20; ⭐ If you like this project, consider giving it a star!
-\</p>
+This repository is maintained as a personal development and portfolio project.
+
+For questions, suggestions, or feedback, you can connect through the GitHub repository.
